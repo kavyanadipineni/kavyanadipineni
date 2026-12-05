@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Kavya 👋
+Student | Learner | Future Developer
 
-<!--
-**kavyanadipineni/kavyanadipineni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+Hi! I'm Kavya. I'm learning coding and building small projects.
+I love to learn new things every day.
 
-Here are some ideas to get you started:
+## What I'm Learning
+- Python
+- HTML & CSS
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 2026 Goals
+- [ ] Build my own projects
+- [ ] Learn Flask and Full-Stack Development
+- [ ] Contribute to Open Source
+
+## Featured Project
+My Profile README - This is my first special repository!
+
+Thanks for visiting my profile! 😊
+Keep learning, keep building, and keep growing. 🚀
